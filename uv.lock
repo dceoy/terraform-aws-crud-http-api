@@ -109,16 +109,16 @@ wheels = [
 
 [[package]]
 name = "boto3"
-version = "1.44.18"
+version = "1.44.19"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "botocore" },
     { name = "jmespath" },
     { name = "s3transfer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/32/20/88578d1af4a43f0f7af294b7acc5950659331389b0e80bff675f89672623/boto3-1.44.18.tar.gz", hash = "sha256:232b51762ec4dc19e3d309f06494b5107101fd487aac9a976f7dfab2a2277304", size = 113600, upload-time = "2026-12-02T17:38:25.246Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/44/c7/818162a4f641b24c30e04075256817fd8f781da0b7da3fbb47c635bff433/boto3-1.44.19.tar.gz", hash = "sha256:34e1d0fd923c25435c95131e9c2da4bef1c937d2fe2655d59f200601ab53f3fd", size = 113572, upload-time = "2026-12-04T20:21:46.104Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/14/ff/b6afdb80b12550d58f4fc0b6ba889bf944846c981c14de5f24c6626ee4fc/boto3-1.44.18-py3-none-any.whl", hash = "sha256:f5a718e7a500dbbaa4a229d64f60f3251f66b1d7923eafc7943ac35ffd156797", size = 140590, upload-time = "2026-12-02T17:38:23.841Z" },
+    { url = "https://files.pythonhosted.org/packages/96/6c/3e29cde4d4145bc5a9b550098694d8461b7c08f9925b37c92adc4d4e8b96/boto3-1.44.19-py3-none-any.whl", hash = "sha256:44a0df026f03730a3b075c0aa21262d2d8361d1457d6d9c86a038548f7e4b537", size = 140588, upload-time = "2026-12-04T20:21:44.886Z" },
 ]
 
 [[package]]
@@ -482,7 +482,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "aws-lambda-powertools", extras = ["tracer"], specifier = ">=3.41.0,<4.0.0" },
-    { name = "boto3", specifier = ">=1.44.18,<2.0.0" },
+    { name = "boto3", specifier = ">=1.44.19,<2.0.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -491,7 +491,7 @@ dev = [
     { name = "pyright", specifier = ">=1.1.379,<1.2.0" },
     { name = "ruff", specifier = ">=0.17.5,<0.18.0" },
     { name = "semgrep", specifier = ">=1.188.0" },
-    { name = "types-aws-xray-sdk", specifier = ">=2.16.0.20261104,<2.17.0" },
+    { name = "types-aws-xray-sdk", specifier = ">=2.16.0.20261204,<2.17.0" },
     { name = "types-jmespath", specifier = ">=1.1.0.20260724,<1.2.0" },
     { name = "types-requests", specifier = ">=2.33.0.20261030,<2.34.0" },
 ]
@@ -1412,11 +1412,11 @@ wheels = [
 
 [[package]]
 name = "types-aws-xray-sdk"
-version = "2.16.0.20261122"
+version = "2.16.0.20261204"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/6a/a4/dc2c26cc073a1239e0d4d45ae3cd6d5426143188d0acd8ccfa8e7ded6453/types_aws_xray_sdk-2.16.0.20261122.tar.gz", hash = "sha256:56ec5b2baf8e4b2545fc706431a69eaeb4963285d2d0ee34a9ca3c5718096872", size = 25122, upload-time = "2026-11-22T08:57:23.328Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/86/72/0eb940d6004621a73acac11a200c41d7b6c48975015558ee5763f8f8e08d/types_aws_xray_sdk-2.16.0.20261204.tar.gz", hash = "sha256:517f788ee0da8943e23c94b804812f62dbc2c416b2ad66ee96a1140d7d2e70e9", size = 25099, upload-time = "2026-12-04T02:37:26.86Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6d/b9/a8fa51ecf4bb15d03e0b87eeb73ae9091136ec55d16a679ea124a5fb27b4/types_aws_xray_sdk-2.16.0.20261122-py3-none-any.whl", hash = "sha256:9d24139a452fcb9135cb398bd968b47846e175044329536da74c551370ce33b7", size = 45179, upload-time = "2026-11-22T08:57:22.501Z" },
+    { url = "https://files.pythonhosted.org/packages/37/25/bec0efd5221b7fb60d4eefdbeb0d733e7bb5c9881325b4df655f2bbce6db/types_aws_xray_sdk-2.16.0.20261204-py3-none-any.whl", hash = "sha256:2c0270cc3d190ca5fb8866e1968a7ad1ff49047a0eadb73ccb788b61ce181cf4", size = 45154, upload-time = "2026-12-04T02:37:26.005Z" },
 ]
 
 [[package]]
