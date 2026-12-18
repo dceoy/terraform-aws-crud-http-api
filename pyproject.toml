@@ -49,13 +49,13 @@ ignore = [
   "EXE",  # flake8-executable (EXE)
   "FA",  # flake8-future-annotations (FA)
   "RET",  # flake8-return (RET)
-  "function-call-in-default-argument",
-  "builtin-argument-shadowing",
+  "function-call-in-parameter-default",
+  "builtin-parameter-shadowing",
   "builtin-import-shadowing",
   "missing-trailing-comma",
   "single-line-implicit-string-concatenation",
   "unnecessary-placeholder",
-  "raise-vanilla-args",
+  "raise-exception-with-message",
 ]
 
 [tool.ruff.lint.pydocstyle]
