@@ -4,18 +4,18 @@ version = "0.0.1"
 requires-python = ">=3.13"
 dependencies = [
   "aws-lambda-powertools[tracer]>=3.41.0,<4.0.0",
-  "boto3>=1.44.22,<2.0.0",
+  "boto3>=1.44.23,<2.0.0",
 ]
 
 [dependency-groups]
 dev = [
   "semgrep>=1.189.0",
-  "ruff>=0.17.5,<0.18.0",
+  "ruff>=0.17.7,<0.18.0",
   "pyright>=1.1.379,<1.2.0",
   "types-aws-xray-sdk>=2.16.0.20261204,<2.17.0",
   "types-jmespath>=1.1.0.20260724,<1.2.0",
   "types-requests>=2.33.0.20261030,<2.34.0",
-  "boto3-stubs>=1.44.21,<2.0.0",
+  "boto3-stubs>=1.44.22,<2.0.0",
 ]
 
 [tool.uv]
@@ -49,13 +49,13 @@ ignore = [
   "EXE",  # flake8-executable (EXE)
   "FA",  # flake8-future-annotations (FA)
   "RET",  # flake8-return (RET)
-  "function-call-in-default-argument",
-  "builtin-argument-shadowing",
+  "function-call-in-parameter-default",
+  "builtin-parameter-shadowing",
   "builtin-import-shadowing",
   "missing-trailing-comma",
   "single-line-implicit-string-concatenation",
   "unnecessary-placeholder",
-  "raise-vanilla-args",
+  "raise-exception-with-message",
 ]
 
 [tool.ruff.lint.pydocstyle]
